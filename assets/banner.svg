@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Humanizer Muse AI — 6 skills: voice, rewrite, social, article, audit">
+  <rect width="1200" height="300" fill="#14100d"/>
+  <rect x="0" y="292" width="1200" height="8" fill="#e8a33d"/>
+  <text x="64" y="118" font-family="Georgia, serif" font-size="72" fill="#f5ead9">Humanizer Muse AI</text>
+  <text x="66" y="172" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#cbb99b">text that sounds like you — ID + EN, anti AI slop</text>
+  <text x="66" y="232" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#8f7f66">voice · rewrite · social · article · audit · facts untouched</text>
+  <circle cx="1052" cy="104" r="52" fill="none" stroke="#e8a33d" stroke-width="5"/>
+  <text x="1052" y="124" font-family="Georgia, serif" font-size="52" fill="#e8a33d" text-anchor="middle">6</text>
+  <text x="1052" y="196" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#cbb99b" text-anchor="middle">skills</text>
+</svg>
